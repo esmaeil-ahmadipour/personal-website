@@ -1,19 +1,19 @@
 number: 1
 author: esmaeil-ahmadipour
 category: engineering
-tags: [flutter]
-linkedinUrl: "https://www.linkedin.com/pulse/architecture-decisions-directories-esmaeil-ahmadipour-8rrme/"
+tags: [architecture]
+linkedinUrl: "https://www.linkedin.com/pulse/why-delivery-slows-down-code-bases-grow-where-real-esmaeil-ahmadipour-vxufe/"
 status: published
-publishedAt: "2026-08-15"
-readingTimeMin: 4
-coverImageUrl: /images/demo/cover-coin.svg
+publishedAt: "2026-07-13"
+readingTimeMin: 11
+coverImageUrl: /images/newsletter/issue-1.webp
 locales:
   en:
-    title: "[Sample] Issue 1"
-    excerpt: "[Sample] Short summary of the issue."
+    title: "Why Delivery Slows Down as Codebases Grow, and Where the Real Problem Starts"
+    excerpt: "Delivery slows down not because codebases get bigger, but because technical decisions get harder and less consistent. A look at Decision Debt and the Engineering Decision System."
   fa:
-    title: "[نمونه] شماره‌ی ۱"
-    excerpt: "[نمونه] خلاصه‌ی کوتاه شماره."
+    title: "چرا با بزرگ‌شدن کدبیس سرعت تحویل کم می‌شود و مشکل واقعی از کجا شروع می‌شود"
+    excerpt: "سرعت تحویل نه به‌خاطر بزرگ‌شدن کدبیس، بلکه به‌خاطر سخت‌تر و ناهمگن‌ترشدن تصمیم‌های فنی کم می‌شود. نگاهی به بدهی تصمیم و سیستم تصمیم‌گیری مهندسی."
   ar:
-    title: "[عينة] العدد ١"
-    excerpt: "[عينة] ملخص قصير للعدد."
+    title: "لماذا يتباطأ التسليم مع نمو قواعد الشيفرة، ومن أين تبدأ المشكلة الحقيقية"
+    excerpt: "لا يتباطأ التسليم لأن قاعدة الشيفرة تكبر، بل لأن القرارات التقنية تصبح أصعب وأقل اتساقاً. نظرة على دين القرارات ونظام القرار الهندسي."
