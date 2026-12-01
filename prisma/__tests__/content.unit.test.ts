@@ -213,9 +213,13 @@ describe("repository content", () => {
   // Development-only item added to try the pipeline; the legacy tests below ignore it.
   const legacyPosts = result.posts.filter((post) => post.slug !== "sample-test-post");
 
-  it("has no validation errors and an empty release manifest", () => {
+  it("has no validation errors and pins exactly the three approved legacy posts", () => {
     assert.deepEqual(result.errors, []);
-    assert.deepEqual(result.manifestSlugs, []);
+    assert.deepEqual([...result.manifestSlugs].sort(), [
+      "flutter-clean-architecture-patterns",
+      "introducing-tarvix-engineering-system",
+      "web3-development-best-practices",
+    ]);
   });
 
   it("contains the three legacy sample posts in all three languages", () => {
